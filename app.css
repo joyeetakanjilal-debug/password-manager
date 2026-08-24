@@ -1,0 +1,233 @@
+* {
+  box-sizing: border-box;
+}
+
+.main-container {
+  background-color: #9ba9eb;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 20px;
+}
+.logo {
+  height: 70px;
+  width: 170px;
+  margin: 10px;
+  align-self: flex-start;
+}
+.input-container {
+  border-radius: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #5763a5;
+  padding: 10px;
+  height: 300px;
+  width: 70vw;
+  margin: 3px;
+}
+.password-container {
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #5763a5;
+  padding: 10px;
+  height: 300px;
+  width: 70vw;
+  margin: 3px;
+}
+.inputCont {
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  height: 260px;
+  width: 350px;
+  background-color: #454f84;
+  padding: 10px;
+}
+.newPasswordHeading {
+  font-family: Roboto;
+  font-size: 24px;
+  color: #f8fafc;
+}
+.number-of-passwords-container {
+  display: flex;
+  flex-direction: row;
+}
+.icons {
+  height: 34px;
+  width: 34px;
+  background-color: #f8fafc;
+  padding: 5px;
+}
+.input {
+  height: 35px;
+  width: 250px;
+}
+.password-manager-pic {
+  height: 300px;
+  width: 300px;
+}
+.inputField {
+  display: flex;
+  flex-direction: row;
+}
+.button {
+  background-color: #0b69ff;
+  border-radius: 5px;
+  padding: 5px;
+  border: none;
+  font-family: Roboto;
+  font-size: 14px;
+  color: #f8fafc;
+  align-self: flex-end;
+  height: 30px;
+  width: 60px;
+  margin: 10px;
+}
+.password-container {
+  display: flex;
+  flex-direction: column;
+}
+.passwordManagerHeader {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  width: 1500px;
+}
+.passwordHeading {
+  font-family: Roboto;
+  font-size: 18px;
+  font-weight: bold;
+  color: #f8fafc;
+}
+.passwordManagerSearchContainer {
+  display: flex;
+  flex-direction: row;
+}
+.searchLogo {
+  height: 24px;
+  width: 24px;
+  background-color: #f8fafc;
+  padding: 5px;
+}
+.password-input {
+  height: 25px;
+  width: 200px;
+}
+.number {
+  font-family: Roboto;
+  background-color: transaprent;
+  border-radius: 10px;
+  border: solid;
+  border-color: #f8fafc;
+  color: #f8fafc;
+  padding: 5px;
+  font-size: 12px;
+  margin: 5px;
+}
+.passwordManagerContainer {
+  display: flex;
+  flex-direction: column;
+  height: 200px;
+  width: 1000px;
+}
+.label-input {
+  font-family: Roboto;
+  font-size: 16px;
+  color: #f8fafc;
+}
+.checkbox-input {
+  height: 16px;
+  width: 16px;
+}
+.checkboxInput {
+  align-self: flex-end;
+}
+.horizontal-line {
+  width: 1000px;
+  height: 2px;
+  background-color: #f8fafc;
+}
+
+.list-of-passwords-container {
+  display: flex;
+  flex-direction: row;
+}
+.no-password-image {
+  height: 100px;
+  width: 150px;
+}
+.no-password-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 70vw;
+}
+
+.no-password-para {
+  font-family: Roboto;
+  font-size: 14px;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.delete-icon {
+  height: 20px;
+  width: 20px;
+  background-color: #5763a5;
+}
+.delete-button {
+  height: 30px;
+  width: 30px;
+  background-color: #5763a5;
+  border: none;
+  align-self: center;
+}
+.password-contents {
+  font-size: 10px;
+  font-family: Roboto;
+  color: #f8fafc;
+  margin: 2px 0;
+}
+.initials {
+  font-size: 14px;
+  font-weight: bold;
+  color: #f8fafc;
+  font-family: Roboto;
+  padding: 10px;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  text-align: center;
+}
+.password-content-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.stars {
+  width: 80px;
+  height: 10px;
+}
+
+.list-items {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  border-radius: 2px;
+  margin: 10px;
+  border: solid;
+  border-color: #f8fafc;
+  border-width: 1px;
+  height: 70px;
+  width: 200px;
+}
